@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Todo App</title>
+  <link rel="stylesheet" href="style.css">
+
+<script type="module" src="script.js"></script>
+
+<body>
+  <div class="container">
+    <h1>Todoリスト</h1>
+
+    <!-- 未ログイン時に表示するエリア -->
+    <div id="auth-section" class="auth-section">
+      <h2>ログイン / 新規登録</h2>
+      <div class="auth-inputs">
+        <input type="email" id="email-input" placeholder="メールアドレス">
+        <input type="password" id="password-input" placeholder="パスワード（6文字以上）">
+      </div>
+      <div class="auth-buttons">
+        <button id="login-button">ログイン</button>
+        <button id="signup-button">新規登録</button>
+      </div>
+      <div class="google-auth">
+        <button id="google-login-button" type="button">Googleでログイン</button>
+      </div>
+      <p id="auth-message" class="auth-message"></p>
+    </div>
+
+    <!-- ログイン後に表示するTodoエリア -->
+    <div id="todo-section" class="todo-section" style="display: none;">
+      <div class="user-bar">
+        <span id="user-email"></span>
+        <button id="logout-button">ログアウト</button>
+      </div>
+
+      <div class="input-group">
+        <input type="text" id="todo-input" placeholder="新しいタスクを入力してください">
+        <button id="add-button">追加</button>
+      </div>
+
+      <div id="todo-list" class="todo-list"></div>
+    </div>
+  </div>
+
+</body>
